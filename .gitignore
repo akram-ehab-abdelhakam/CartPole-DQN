@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local backup of original files (not committed)
+original_backup/
+
+# Intermediate figure exports used when building the report
+media/figures/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
