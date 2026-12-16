@@ -105,13 +105,13 @@ Primary metric: **`final_greedy_eval`** (`epsilon = 0` on 10 fresh episodes in a
 
 ## Team Members
 
-| # | Name | Student ID |
-|---|---|---|
-| 1 | Soliman Walid | 4241117 |
-| 2 | Akram Ehab | 4241078 |
-| 3 | Ahmed Mohamed | 4241077 |
-| 4 | Hesham Hussein | 4241084 |
-| 5 | Mariam Mohamed | 4241110 |
-| 6 | Aya Alaa | 4241113 |
-| 7 | Haneen Mohamed | 4241098 |
-| 8 | Alaa Mostafa | 4241093 |
+| Name |
+|---|
+ Akram Ehab
+ Soliman Walid
+ Ahmed Mohamed
+ Hesham Hussein
+ Mariam Mohamed
+ Aya Alaa
+ Haneen Mohamed
+ Alaa Mostafa
