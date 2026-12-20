@@ -133,7 +133,3 @@ We give the trained agent one sudden push while it balances, and measure the **s
 | Soliman Walid |
 | Ahmed Mohamed |
 | Hesham Hussein |
-| Mariam Mohamed |
-| Aya Alaa |
-| Haneen Mohamed |
-| Alaa Mostafa |
